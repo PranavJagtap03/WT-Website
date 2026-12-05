@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /signup
+Disallow: /admin
+
+Sitemap: https://genius-champs-preschool.web.app/sitemap.xml
